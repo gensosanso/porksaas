@@ -380,6 +380,12 @@ const FinancialManagement = () => {
   const [filterCategory, setFilterCategory] = useState<string>("all");
   const [filterStatus, setFilterStatus] = useState<string>("all");
 
+  const handleFilterTypeChange = (value: string) => {
+    if (value === "all" || value === "income" || value === "expense") {
+      setFilterType(value as "all" | "income" | "expense");
+    }
+  };
+
   const financialSummary = calculateFinancialSummary(transactions);
 
   const filteredTransactions = transactions.filter((transaction) => {
@@ -701,7 +707,7 @@ const FinancialManagement = () => {
               />
             </div>
             <div className="flex gap-2">
-              <Select value={filterType} onValueChange={setFilterType}>
+              <Select value={filterType} onValueChange={handleFilterTypeChange}>
                 <SelectTrigger className="w-32">
                   <SelectValue placeholder="Type" />
                 </SelectTrigger>

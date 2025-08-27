@@ -94,7 +94,7 @@ class BreedingAlgorithm {
 
     // Female-specific checks
     if (animal.sex === "female") {
-      if (animal.status === "pregnant") return false;
+      // Note: pregnant status is already excluded by the "healthy" check above
 
       // Check breeding cooldown
       if (animal.lastBreedingDate) {

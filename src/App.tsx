@@ -6,7 +6,7 @@ import BreedingPage from "./components/breeding/BreedingPage";
 import EnclosuresPage from "./components/enclosures/EnclosuresPage";
 import FinancePage from "./components/financial/FinancePage";
 import SettingsPage from "./components/settings/SettingsPage";
-import routes from "tempo-routes";
+// import routes from "tempo-routes";
 
 function App() {
   return (
@@ -20,7 +20,7 @@ function App() {
           <Route path="/financial" element={<FinancePage />} />
           <Route path="/settings" element={<SettingsPage />} />
         </Routes>
-        {import.meta.env.VITE_TEMPO === "true" && useRoutes(routes)}
+        {/* {import.meta.env.VITE_TEMPO === "true" && useRoutes(routes)} */}
       </>
     </Suspense>
   );
